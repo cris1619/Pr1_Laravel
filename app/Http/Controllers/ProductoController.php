@@ -50,18 +50,21 @@ class ProductoController extends Controller
 
     /**
      * Show the form for editing the specified resource.
-     */
-    public function edit(Producto $producto)
+     */ 
+    public function edit($id)
     {
-        //
+        $producto = Producto::findorfail($id);
+        return view('Producto.actualizar', compact('producto'));
     }
 
     /**
      * Update the specified resource in storage.
      */
-    public function update(Request $request, Producto $producto)
+    public function update(Request $request ,$id)
     {
-        //
+        $producto = Producto::findorfail($id);
+        $producto->update($request->all());
+        return redirect()->route('producto.index');
     }
 
     /**

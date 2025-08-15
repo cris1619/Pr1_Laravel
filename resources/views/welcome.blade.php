@@ -12,11 +12,27 @@
         body{
             font-family: "Play", sans-serif;
         }
+
+        .image-container {
+            background-image: url('https://cdn-icons-png.flaticon.com/512/10635/10635076.png');
+            text-align: center;
+            background-size: 300px;
+            background-position: center;
+            padding: 100px;
+            border-radius: 15px;
+        }
+  
+
     </style>
 
     <div class="container mt-4">
         <h1>🗂️ Administracion</h1>
-        <a href="{{ route('producto.index') }}" class="btn btn-info">📊 Ir a gestionar Productos</a>
+        <div class="d-grid gap-2 btn btn-lg" >
+            <a href="{{ route('producto.index') }}" class="btn btn-info btn-lg">📊 Ir a gestionar Productos</a>
+        </div>
+        <div class="image-container">
+            <img src="https://cdn-icons-png.flaticon.com/512/10635/10635076.png" alt="Imagen de ejemplo">
+        </div>
     </div>
    
     

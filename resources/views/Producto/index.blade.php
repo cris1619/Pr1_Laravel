@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -54,7 +54,8 @@
                     <td>{{$producto->precio_compra}}</td>
                     <td>{{$producto->stock}}</td>
                     <td>                        
-                        <a href=""class = "btn btn-success btn-sm"> 🔄 Actualizar</a></td>
+                        <a href="{{ route('producto.editar', $producto->id) }}"class = "btn btn-success btn-sm"> 🔄 Actualizar</a>
+                    </td>
                     <td>
                        <form action="{{ route('producto.eliminar', $producto->id) }}" method="POST">
                             @csrf
@@ -66,7 +67,7 @@
         </tbody>
         </table>
     <div class="text-end">
-        <a href="{{ route('producto.welcome') }}" class="btn btn-info btn-sm">◀️ Volver al index</a>
+        <a href="{{ route('producto.welcome') }}" class="btn btn-info btn-sm">◀️ Volver al menu</a>
         <a href="{{ route('producto.crear') }}" class="btn btn- btn-sm">➕ Agregar Producto</a>
 
     </div>
